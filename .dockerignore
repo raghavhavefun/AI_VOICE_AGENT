@@ -1,0 +1,15 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.db
+.env
+.env.local
+dashboard/
+.git/
+.gitignore
+.dockerignore
+README.md
+transfer_call.md
